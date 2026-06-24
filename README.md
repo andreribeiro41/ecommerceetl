@@ -1,4 +1,4 @@
-# 🟢 E-commerce ETL Pipeline — Projeto Iniciante
+# 🟢 E-commerce ETL Pipeline 
 
 > Pipeline ETL completo para dados de e-commerce usando Python, Pandas e SQLite.
 
@@ -63,7 +63,7 @@ python src/generate_data.py
 # 3. Rodar o pipeline
 python src/etl.py
 
-# 4. Explorar os dados(Excute no terminal)
+# 4. Explorar os dados(Exeecute no terminal)
 python src/run_analytics.py
 ```
 
